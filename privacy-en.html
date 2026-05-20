@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Privacy Policy · Poker Trainer</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", sans-serif;
+    background: #fafafa;
+    color: #1a1a1a;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+  @media (max-width: 540px) { .wrap { padding: 32px 16px; } }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin: 32px 0 12px; }
+  p.sub { color: #666; margin: 0 0 32px; font-size: 14px; }
+  ul { padding-left: 22px; }
+  li { margin: 8px 0; }
+  a { color: #1a73e8; }
+  .back { display: inline-block; margin-bottom: 24px; font-size: 13px; }
+  .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #eee;
+    color: #999; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← Back to index</a>
+  <h1>Privacy Policy</h1>
+  <p class="sub">Last updated: 2026-05-21 · Applies to Poker Trainer v1.0 and later</p>
+
+  <h2>Overview</h2>
+  <p>Poker Trainer ("the App") is a Texas Hold'em practice and coaching
+    tool. It does not involve real-money gambling and does not collect
+    personally identifiable information for commercial use. This policy
+    explains what data the App collects, how it is used, and how it is
+    protected.</p>
+
+  <h2>Data We Collect</h2>
+  <ul>
+    <li><strong>On-device storage:</strong> your hand history, training
+      progress and statistics live entirely on your device
+      (SharedPreferences / local SQLite) and are not uploaded to any
+      server.</li>
+    <li><strong>AI coach review data:</strong> when you trigger an AI
+      review, your hand history is sent to our server. The server
+      invokes the Claude Code and Codex CLIs (no third-party API
+      tokens involved) to generate the analysis. Hand data carries no
+      personal identifiers and is not retained beyond the cache TTL
+      needed to return repeat reviews.</li>
+    <li><strong>Crash reports (opt-in):</strong> with your explicit
+      consent, anonymized crash logs are sent to Sentry to help us
+      diagnose bugs. Consent is OFF by default; you can revoke it at
+      any time in the app's settings, and the change takes effect
+      immediately on the next event.</li>
+  </ul>
+
+  <h2>Data We Do Not Collect</h2>
+  <ul>
+    <li>Location, contacts, photos, address book — none.</li>
+    <li>The microphone permission is only used if you ever enable
+      "voice input" (a future feature). The current v1.0 release does
+      not record audio.</li>
+    <li>Advertising identifiers (IDFA / AAID) — we do not include any
+      ad SDKs and do not request the ad identifier.</li>
+  </ul>
+
+  <h2>Third-Party Services</h2>
+  <ul>
+    <li><strong>Server-side Claude Code / Codex CLIs</strong> (powered
+      by Anthropic / OpenAI subscriptions): generate AI coach reviews
+      — hand data only, no personal identifiers attached.</li>
+    <li><strong>Sentry</strong> (opt-in only): anonymized crash
+      reporting.</li>
+    <li><strong>Google Play Billing</strong> (future v2+ subscription
+      validation only — the current v1.0 release does not offer
+      in-app purchases).</li>
+  </ul>
+  <p>Each provider has its own privacy policy.</p>
+
+  <h2>Data Retention</h2>
+  <p>You have full control over local data — wipe it from "Settings →
+    My Stats → Delete all data". Server-side hand review caches expire
+    after their TTL and are not used to build user profiles.</p>
+
+  <h2>Children</h2>
+  <p>The App is rated for users 18 years and older due to its
+    simulated gambling content. It is not directed to children and
+    does not knowingly collect data from them. If we discover such
+    data, we will delete it; please contact us.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>We may update this policy. The "last updated" date at the top
+    will change accordingly. Material changes that affect what data
+    we collect will be announced in-app on next launch.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or concerns? Email
+    <a href="mailto:yjwxfai@gmail.com">yjwxfai@gmail.com</a>.</p>
+
+  <p class="footer">© 2026 Poker Trainer · v1.0 release</p>
+</div>
+</body>
+</html>

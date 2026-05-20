@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>隐私政策 · Poker Trainer</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Microsoft YaHei", "PingFang SC", sans-serif;
+    background: #fafafa;
+    color: #1a1a1a;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+  @media (max-width: 540px) { .wrap { padding: 32px 16px; } }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin: 32px 0 12px; }
+  p.sub { color: #666; margin: 0 0 32px; font-size: 14px; }
+  ul { padding-left: 22px; }
+  li { margin: 8px 0; }
+  a { color: #1a73e8; }
+  .back { display: inline-block; margin-bottom: 24px; font-size: 13px; }
+  .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #eee;
+    color: #999; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 返回首页</a>
+  <h1>隐私政策</h1>
+  <p class="sub">最后更新：2026-05-21 · 适用于 Poker Trainer v1.0 及更新版本</p>
+
+  <h2>概述</h2>
+  <p>Poker Trainer（以下简称"本应用"）是一款德州扑克练习与教学工具，
+    不涉及任何真实金钱博彩，也不为商业用途收集任何用户个人身份信息。
+    本政策说明本应用收集哪些数据、如何使用，以及如何保护它们。</p>
+
+  <h2>我们收集的数据</h2>
+  <ul>
+    <li><strong>设备本地存储</strong>：您的手牌历史、训练进度、统计数据
+      全部存储在您的设备本地（SharedPreferences / 本地 SQLite），不会
+      上传到任何服务器。</li>
+    <li><strong>AI 教练复盘数据</strong>：当您使用"AI 复盘"功能时，
+      您的手牌历史会被发送到我们的服务器。服务器调用 Claude Code /
+      Codex 命令行子进程生成分析（不通过任何第三方 API token）。手牌
+      数据不含任何个人身份信息，缓存有限期满即清理，不用于构建用户画像。</li>
+    <li><strong>崩溃日志（可选）</strong>：在您明确同意的前提下，应用
+      会将匿名化的崩溃日志通过 Sentry 发送给我们，仅用于修复 bug。
+      该选项默认<strong>关闭</strong>，您可以随时在应用设置中撤销同意，
+      撤销会立即生效（下一次事件就会被丢弃，不会再上报）。</li>
+  </ul>
+
+  <h2>我们不收集的数据</h2>
+  <ul>
+    <li>位置、联系人、相册、通讯录 —— 完全不收集。</li>
+    <li>麦克风权限仅在您主动启用"语音输入"功能时使用（未来版本功能）。
+      当前 v1.0 不录制任何音频。</li>
+    <li>广告标识符（IDFA / AAID）—— 我们不集成任何广告 SDK，不请求广告 ID。</li>
+  </ul>
+
+  <h2>第三方服务</h2>
+  <ul>
+    <li><strong>服务器端 Claude Code / Codex 命令行</strong>（由
+      Anthropic / OpenAI 订阅驱动）：生成 AI 教练复盘 —— 仅手牌数据，
+      不附带任何个人身份信息。</li>
+    <li><strong>Sentry</strong>（仅在用户同意时启用）：匿名崩溃日志。</li>
+    <li><strong>Google Play Billing</strong>（未来 v2+ 订阅校验用，
+      当前 v1.0 未启用内购）。</li>
+  </ul>
+  <p>每个第三方服务都有各自的隐私政策。</p>
+
+  <h2>数据保留</h2>
+  <p>本地数据完全由您控制 —— 可在"设置 → 我的数据 → 删除所有数据"
+    一键清空。服务器端的复盘缓存到期自动过期，不用于构建用户画像。</p>
+
+  <h2>儿童</h2>
+  <p>本应用因为包含模拟博彩内容，分级为 18 岁及以上用户使用。本应用不
+    针对儿童，也不主动收集儿童数据。如果发现误收集，请联系我们删除。</p>
+
+  <h2>本政策的修改</h2>
+  <p>我们可能会更新本政策。页面顶部的"最后更新"日期会同步变更。
+    重大修改（例如改变我们收集的数据类型）会通过应用内通知告知您。</p>
+
+  <h2>联系我们</h2>
+  <p>如有任何疑问或顾虑，请发送邮件至
+    <a href="mailto:yjwxfai@gmail.com">yjwxfai@gmail.com</a>。</p>
+
+  <p class="footer">© 2026 Poker Trainer · v1.0 release</p>
+</div>
+</body>
+</html>
